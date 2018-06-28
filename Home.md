@@ -1,0 +1,3 @@
+Welcome to the LanguageIdentification wiki!
+1.INTRODUCTION 
+There are more than 6900 languages in use this entire world. Today data in internet is generated in various forms example (your story in instagram, tweets in twitter, research reports and many more). If we notice, this data is also written in different languages. So identifying in which language a document is in becomes a critical. Identifying a language uniquely from set of similar languages is a challenge. Ex: Spanish, French, Portuguese are derived from Latin and they are almost similar. In this project we tried to address this problem using NGRAM frequency comparison technique. 
